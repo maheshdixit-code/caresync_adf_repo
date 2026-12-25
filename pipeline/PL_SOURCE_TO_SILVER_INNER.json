@@ -422,7 +422,7 @@
 						"parameters": {
 							"container": "landing",
 							"folder": {
-								"value": "@concat(\n    'SELECT * FROM PUBLIC.',\n    activity('Read table details').output.firstRow.source_table_name,\n    if(\n        equals(activity('Read table details').output.firstRow.load_type, 'FULL'),\n        '',\n        concat(\n            ' WHERE ',\n            activity('Read table details').output.firstRow.watermark_column ,\n            ' > ''',\n            variables('watermark_value'),\n            ''''\n        )\n    )\n)",
+								"value": "@concat(\n    activity('Read table details').output.firstRow.source_system,\n    '/',\n    activity('Read table details').output.firstRow.source_table_name,\n    '/',\n    variables('start_time')\n)",
 								"type": "Expression"
 							}
 						}
