@@ -123,7 +123,10 @@
 							"value": "@coalesce(activity('Read table details').output.firstRow.merge_keys,'')",
 							"type": "Expression"
 						},
-						"load_type": "@activity('Read table details').output.firstRow.load_type"
+						"load_type": {
+							"value": "@activity('Read table details').output.firstRow.load_type",
+							"type": "Expression"
+						}
 					}
 				},
 				"linkedServiceName": {
