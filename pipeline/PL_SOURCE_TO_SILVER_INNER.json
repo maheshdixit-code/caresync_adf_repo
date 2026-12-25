@@ -150,14 +150,6 @@
 						"table_name": {
 							"value": "@activity('Read table details').output.firstRow.bronze_table_name",
 							"type": "Expression"
-						},
-						"merge_keys": {
-							"value": "@coalesce(activity('Read watermark').output.firstRow.merge_keys,'')",
-							"type": "Expression"
-						},
-						"load_type": {
-							"value": "@activity('Read table details').output.firstRow.load_type",
-							"type": "Expression"
 						}
 					}
 				},
@@ -195,7 +187,9 @@
 						"table_name": {
 							"value": "@activity('Read table details').output.firstRow.silver_table_name",
 							"type": "Expression"
-						}
+						},
+						"merge_keys": "@coalesce(activity('Read watermark').output.firstRow.merge_keys,'')",
+						"load_type": "@activity('Read table details').output.firstRow.load_type"
 					}
 				},
 				"linkedServiceName": {
