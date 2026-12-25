@@ -460,8 +460,7 @@
 		],
 		"parameters": {
 			"table_id": {
-				"type": "string",
-				"defaultValue": "3"
+				"type": "string"
 			},
 			"adf_run_id": {
 				"type": "string",
