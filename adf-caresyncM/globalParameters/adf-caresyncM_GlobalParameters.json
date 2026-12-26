@@ -1,1 +1,14 @@
-{}
+{
+	"email_receipent": {
+		"type": "string",
+		"value": "maheshdixit879@gmail.com"
+	},
+	"env": {
+		"type": "string",
+		"value": "DEV"
+	},
+	"logic_app_url": {
+		"type": "string",
+		"value": "https://prod-18.centralindia.logic.azure.com:443/workflows/3d34faf27a634118a97b2e87d092ebc2/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=YJAkUHOigOOjJC9CeZdW6WulFL4DW4CJF195usH3gv8"
+	}
+}
