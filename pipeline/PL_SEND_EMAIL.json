@@ -89,8 +89,8 @@
 				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
-					"retry": 0,
-					"retryIntervalInSeconds": 30,
+					"retry": 2,
+					"retryIntervalInSeconds": 180,
 					"secureOutput": false,
 					"secureInput": false
 				},
@@ -99,7 +99,7 @@
 					"source": {
 						"type": "AzureSqlSource",
 						"sqlReaderQuery": {
-							"value": "select count(*) as COUNT from ctrl.audit_log \nwhere adf_run_id='@{pipeline().parameters.adf_run_id}''\nand STATUS != 'SUCCESS'",
+							"value": "select count(*) as COUNT from ctrl.audit_log \nwhere adf_run_id='@{pipeline().parameters.adf_run_id}'\nand STATUS != 'SUCCESS'",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00",
